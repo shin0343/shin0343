@@ -8,8 +8,6 @@
 
 `6+ years C++ / Linux` &nbsp;·&nbsp; `M.S. AI @ Santa Clara University` &nbsp;·&nbsp; `DBIS Lab Researcher`
 
-<a href="https://www.linkedin.com/in/jay-jaehyup-shin-08843a190/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-
 </div>
 
 ---
