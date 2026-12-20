@@ -6,7 +6,7 @@
 
 ### Systems engineer building reliable, efficient, and secure AI infrastructure.
 
-`6+ years C++ / Linux` &nbsp;·&nbsp; `M.S. AI @ Santa Clara University` &nbsp;·&nbsp; `DBIS Lab Researcher`
+`6+ yrs SWE` &nbsp;·&nbsp; `M.S. AI @ Santa Clara University` &nbsp;·&nbsp; `DBIS Lab Researcher`
 
 </div>
 
